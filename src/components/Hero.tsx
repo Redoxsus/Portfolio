@@ -52,7 +52,7 @@ export const Hero = () => {
 
         <Button variant="outline" asChild>
           <a 
-            href="/CV Bryan Fidello.pdf" 
+            href="./CV Bryan Fidello.pdf" 
             download="CV Bryan Fidello.pdf"
           >
             Download CV

@@ -38,7 +38,7 @@ export const Profile = () => {
                 </div>
 
                 <img 
-                src="/avatar.png"
+                src="./avatar.png"
                 alt=""
                 className="lg:w-96 rounded-2xl object-cover"
                 />

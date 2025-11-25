@@ -93,25 +93,25 @@ const socialLinks: LinksType[] = [
 
 const projectsData: ProjectType[] = [
   {
-    imgSrc: '/images/project-ph-1.png',
+    imgSrc: './images/project-ph-1.png',
     title: 'Weather Prediction',
     tags: ['Source Code'],
     projectLink: 'https://github.com/Redoxsus/Weather-Prediction-Using-Machine-Learning-Models.git',
   },
   {
-    imgSrc: '/images/project-ph-2.png',
+    imgSrc: './images/project-ph-2.png',
     title: 'Email SMS Spam Detection',
     tags: ['Source Code'],
     projectLink: 'https://github.com/Redoxsus/Email-SMS-Spam-Detection-Using-Machine-Learning-Naive-Bayes-TF-IDF.git',
   },
   {
-    imgSrc: '/images/project-ph-3.png',
+    imgSrc: './images/project-ph-3.png',
     title: 'Full stack Lifestyle Web Mockup',
     tags: ['Source Code'],
     projectLink: 'https://github.com/Redoxsus/FullStack-Lifestyle-Web-Mockup.git',
   },
   {
-    imgSrc: '/images/project-ph-4.png',
+    imgSrc: './images/project-ph-4.png',
     title: 'Diabetes Prediction',
     tags: ['Source Code'],
     projectLink: 'https://github.com/Redoxsus/Diabetes-Prediction-Using-ANN-KNN-and-Decision-Tree-Algorithms.git',
@@ -157,35 +157,35 @@ const experience: ExperienceType[] = [
 const tools: ToolsType[] = [
   {
     label: 'Figma',
-    imgSrc: '/images/tools/figma.svg',
+    imgSrc: './images/tools/figma.svg',
   },
   {
     label: 'React',
-    imgSrc: '/images/tools/react.svg',
+    imgSrc: './images/tools/react.svg',
   },
   {
     label: 'CSS',
-    imgSrc: '/images/tools/css3.svg',
+    imgSrc: './images/tools/css3.svg',
   },
   {
     label: 'MySql',
-    imgSrc: '/images/tools/mysql.png',
+    imgSrc: './images/tools/mysql.png',
   },
   {
     label: 'Python',
-    imgSrc: '/images/tools/python.png',
+    imgSrc: './images/tools/python.png',
   },
   {
     label: 'Pandas',
-    imgSrc: '/images/tools/pandas.png',
+    imgSrc: './images/tools/pandas.png',
   },
   {
     label: 'Tensorflow',
-    imgSrc: '/images/tools/tensorflow.png',
+    imgSrc: './images/tools/tensorflow.png',
   },
   {
     label: 'Scikit-learn',
-    imgSrc: '/images/tools/scikit.png',
+    imgSrc: './images/tools/scikit.png',
   },
 ];
 
